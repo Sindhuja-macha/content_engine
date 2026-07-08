@@ -1,0 +1,16 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+streamlit==1.35.0
+requests==2.32.3
+python-dotenv==1.0.1
+Pillow==10.4.0
+numpy>=1.24.0
+
+# ── Video ─────────────────────────────────────────────────────────────────────
+imageio==2.36.1
+imageio-ffmpeg==0.5.1
+
+# ── [ADDITION 2] Voiceover — fal.ai TTS client ───────────────────────────────
+# fal_client is the official SDK for fal.ai (playai-tts and kokoro models).
+# The app degrades gracefully (Google TTS fallback) if this package is absent,
+# but installing it enables high-quality MP3 voiceover generation.
+fal-client==0.5.9

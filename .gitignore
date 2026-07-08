@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python Caches & Builds
+__pycache__/
+*.pyc
+.dist/
+
+# Application Logs & Generated Media
+logs/
+*.log
+generated/
+voiceover_*.mp3
